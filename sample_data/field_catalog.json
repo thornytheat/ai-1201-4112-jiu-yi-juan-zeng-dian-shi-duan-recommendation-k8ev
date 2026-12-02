@@ -1,0 +1,686 @@
+{
+  "demo_roles": [
+    "public"
+  ],
+  "expected": {
+    "degraded": "collection-advised",
+    "normal": "collection-advised",
+    "recovered": "collection-advised"
+  },
+  "incident": {
+    "base": 1,
+    "operation_id": "feed-incident",
+    "remove": [],
+    "upsert": [
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 145,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 东站图书亭",
+        "dropoff_queue_minutes": 15.0,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "east-station-library",
+        "intake_kilos": 40.0,
+        "intake_state": "open",
+        "location": [
+          125,
+          35
+        ],
+        "on_hand": 8,
+        "opening_length_minutes": 240.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-1",
+        "plan_dropoff_updated_at": 1796099930,
+        "quarantined": 0,
+        "remaining_bag_slots": 30.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796100080,
+            "received_at": 1796100082,
+            "schema": 2,
+            "value": 3
+          },
+          {
+            "at": 1796099920,
+            "received_at": 1796099940,
+            "schema": 99,
+            "value": 4
+          },
+          {
+            "at": "not a timestamp"
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "central-series",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "publisher-register",
+        "default_walk_m": 255,
+        "donation_stream": "textile_drop-satellite",
+        "dropoff_name": "Clothing Donation · 西站回收亭",
+        "dropoff_queue_minutes": 23.25,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "station-west",
+        "intake_kilos": 48.0,
+        "intake_state": "open",
+        "location": [
+          195,
+          65
+        ],
+        "on_hand": 9,
+        "opening_length_minutes": 268.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-1",
+        "plan_dropoff_updated_at": 1796099890,
+        "quarantined": 1,
+        "remaining_bag_slots": 35.5,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796100080,
+            "received_at": 1796100082,
+            "schema": 2,
+            "value": 3
+          },
+          {
+            "at": 1796099920,
+            "received_at": 1796099940,
+            "schema": 99,
+            "value": 4
+          },
+          {
+            "at": "not a timestamp"
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "central-series",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 365,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 集市旁捐赠机",
+        "dropoff_queue_minutes": 31.5,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "station-market",
+        "intake_kilos": 56.0,
+        "intake_state": "open",
+        "location": [
+          265,
+          95
+        ],
+        "on_hand": 10,
+        "opening_length_minutes": 296.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-2",
+        "plan_dropoff_updated_at": 1796099850,
+        "quarantined": 0,
+        "remaining_bag_slots": 41.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796100080,
+            "received_at": 1796100082,
+            "schema": 2,
+            "value": 3
+          },
+          {
+            "at": 1796099920,
+            "received_at": 1796099940,
+            "schema": 99,
+            "value": 4
+          },
+          {
+            "at": "not a timestamp"
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "station-market",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "campus",
+        "collection_vendor": "publisher-register",
+        "default_walk_m": 475,
+        "donation_stream": "textile_drop-satellite",
+        "dropoff_name": "Clothing Donation · 校园生活广场",
+        "dropoff_queue_minutes": 39.75,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "campus-hall",
+        "intake_kilos": 64.0,
+        "intake_state": "open",
+        "location": [
+          335,
+          125
+        ],
+        "on_hand": 11,
+        "opening_length_minutes": 324.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-2",
+        "plan_dropoff_updated_at": 1796099810,
+        "quarantined": 1,
+        "remaining_bag_slots": 46.5,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796100080,
+            "received_at": 1796100082,
+            "schema": 2,
+            "value": 3
+          },
+          {
+            "at": 1796099920,
+            "received_at": 1796099940,
+            "schema": 99,
+            "value": 4
+          },
+          {
+            "at": "not a timestamp"
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "campus-hall",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 585,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 周转暂停点",
+        "dropoff_queue_minutes": 48.0,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "intake-closed",
+        "intake_kilos": 72.0,
+        "intake_state": "open",
+        "location": [
+          405,
+          155
+        ],
+        "on_hand": 12,
+        "opening_length_minutes": 352.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-3",
+        "plan_dropoff_updated_at": 1796099770,
+        "quarantined": 0,
+        "remaining_bag_slots": 52.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796100080,
+            "received_at": 1796100082,
+            "schema": 2,
+            "value": 3
+          },
+          {
+            "at": 1796099920,
+            "received_at": 1796099940,
+            "schema": 99,
+            "value": 4
+          },
+          {
+            "at": "not a timestamp"
+          }
+        ],
+        "stop_sale": true,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "intake-closed",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      }
+    ]
+  },
+  "initial": {
+    "base": 0,
+    "operation_id": "initial-catalog",
+    "settings": {
+      "converted_error": 5,
+      "district_coverage": [
+        "station",
+        "campus"
+      ],
+      "district_default": "station",
+      "donation_drop_need_aliases": {
+        "garment bank": "clothing donation",
+        "reuse bin": "clothing donation",
+        "textile drop": "clothing donation"
+      },
+      "estimate_unit": "minutes",
+      "fallback_error": 12,
+      "fallback_feature": 16,
+      "feature_migrations": {
+        "1": {
+          "multiplier": 0.5,
+          "target": 2
+        }
+      },
+      "feature_schema": 2,
+      "feature_unit": "minutes",
+      "maximum_sample_age": 900,
+      "minimum_coverage": 0.5,
+      "native_error": 2,
+      "plan_dropoff_sources": [
+        "field-log",
+        "publisher-register"
+      ],
+      "plan_dropoff_stations": [
+        "textile_drop-office",
+        "textile_drop-satellite"
+      ],
+      "recall_limit": 100,
+      "recommend_handoff_directory": {
+        "default": {
+          "action": "Review the held records before proceeding.",
+          "team": "Textile Dispatch"
+        }
+      },
+      "return_buffer": 300,
+      "wait_weight": 13
+    },
+    "upsert": [
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 145,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 东站图书亭",
+        "dropoff_queue_minutes": 15.0,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "east-station-library",
+        "intake_kilos": 40.0,
+        "intake_state": "open",
+        "location": [
+          125,
+          35
+        ],
+        "on_hand": 8,
+        "opening_length_minutes": 240.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-1",
+        "plan_dropoff_updated_at": 1796099930,
+        "quarantined": 0,
+        "remaining_bag_slots": 30.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796099760,
+            "received_at": 1796099768,
+            "schema": 1,
+            "value": 9
+          },
+          {
+            "at": 1796100070,
+            "received_at": 1796100072,
+            "schema": 2,
+            "value": 3
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "central-series",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "publisher-register",
+        "default_walk_m": 255,
+        "donation_stream": "textile_drop-satellite",
+        "dropoff_name": "Clothing Donation · 西站回收亭",
+        "dropoff_queue_minutes": 23.25,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "station-west",
+        "intake_kilos": 48.0,
+        "intake_state": "open",
+        "location": [
+          195,
+          65
+        ],
+        "on_hand": 9,
+        "opening_length_minutes": 268.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-1",
+        "plan_dropoff_updated_at": 1796099890,
+        "quarantined": 1,
+        "remaining_bag_slots": 35.5,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796099760,
+            "received_at": 1796099768,
+            "schema": 2,
+            "value": 10
+          },
+          {
+            "at": 1796100070,
+            "received_at": 1796100072,
+            "schema": 2,
+            "value": 3
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "central-series",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 365,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 集市旁捐赠机",
+        "dropoff_queue_minutes": 31.5,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "station-market",
+        "intake_kilos": 56.0,
+        "intake_state": "open",
+        "location": [
+          265,
+          95
+        ],
+        "on_hand": 10,
+        "opening_length_minutes": 296.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-2",
+        "plan_dropoff_updated_at": 1796099850,
+        "quarantined": 0,
+        "remaining_bag_slots": 41.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796099760,
+            "received_at": 1796099768,
+            "schema": 2,
+            "value": 11
+          },
+          {
+            "at": 1796100070,
+            "received_at": 1796100072,
+            "schema": 2,
+            "value": 3
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "station-market",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "campus",
+        "collection_vendor": "publisher-register",
+        "default_walk_m": 475,
+        "donation_stream": "textile_drop-satellite",
+        "dropoff_name": "Clothing Donation · 校园生活广场",
+        "dropoff_queue_minutes": 39.75,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "campus-hall",
+        "intake_kilos": 64.0,
+        "intake_state": "open",
+        "location": [
+          335,
+          125
+        ],
+        "on_hand": 11,
+        "opening_length_minutes": 324.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-2",
+        "plan_dropoff_updated_at": 1796099810,
+        "quarantined": 1,
+        "remaining_bag_slots": 46.5,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796099760,
+            "received_at": 1796099768,
+            "schema": 2,
+            "value": 12
+          },
+          {
+            "at": 1796100070,
+            "received_at": 1796100072,
+            "schema": 2,
+            "value": 3
+          }
+        ],
+        "stop_sale": false,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "campus-hall",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      },
+      {
+        "area": "station",
+        "collection_vendor": "field-log",
+        "default_walk_m": 585,
+        "donation_stream": "textile_drop-office",
+        "dropoff_name": "Clothing Donation · 周转暂停点",
+        "dropoff_queue_minutes": 48.0,
+        "fixed_fee": 0,
+        "food_or_wet": false,
+        "fulfillment": "enabled",
+        "id": "intake-closed",
+        "intake_kilos": 72.0,
+        "intake_state": "open",
+        "location": [
+          405,
+          155
+        ],
+        "on_hand": 12,
+        "opening_length_minutes": 352.0,
+        "pickup_modes": [
+          "staffed",
+          "locker"
+        ],
+        "plan_dropoff_batch": "readings-3",
+        "plan_dropoff_updated_at": 1796099770,
+        "quarantined": 0,
+        "remaining_bag_slots": 52.0,
+        "reserved": 3,
+        "safe_until": 1796103600,
+        "samples": [
+          {
+            "at": 1796099760,
+            "received_at": 1796099768,
+            "schema": 2,
+            "value": "unreadable"
+          },
+          {
+            "at": 1796100070,
+            "received_at": 1796100072,
+            "schema": 2,
+            "value": 3
+          }
+        ],
+        "stop_sale": true,
+        "textile_intake_facets": [
+          "clothing donation",
+          "accessible",
+          "walk-up"
+        ],
+        "textile_intake_group": "intake-closed",
+        "textile_intake_live_from": 1796013600,
+        "textile_intake_live_until": 1796121600,
+        "textile_intake_publisher": "operations",
+        "textile_intake_terms": [
+          "clothing donation",
+          "textile drop"
+        ],
+        "usage_fee": 1
+      }
+    ]
+  },
+  "request": {
+    "at": 1796100000,
+    "limit": 6,
+    "options": {
+      "district": "station",
+      "minimum": 2,
+      "origin": [
+        90,
+        20
+      ],
+      "pickup_mode": "staffed"
+    },
+    "query": "textile drop district:station"
+  }
+}

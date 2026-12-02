@@ -1,0 +1,14 @@
+{
+  "at": 1796100000,
+  "limit": 6,
+  "options": {
+    "district": "station",
+    "minimum": 2,
+    "origin": [
+      90,
+      20
+    ],
+    "pickup_mode": "staffed"
+  },
+  "query": "textile drop district:station"
+}
