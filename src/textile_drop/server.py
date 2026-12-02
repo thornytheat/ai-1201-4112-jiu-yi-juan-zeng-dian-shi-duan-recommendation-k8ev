@@ -5,7 +5,7 @@ from threading import BoundedSemaphore
 from urllib.parse import urlsplit
 
 from .contracts import TextileIntakeReader, Rejected, decode, encode, identifier, words
-from .portal import STATION_LOOKUP
+from .portal import STATION_LOOKUP, DIVERSION_LOOKUP
 
 STATION_PUBLISH = '/api/releases'
 STATION_REVERT = '/api/rollbacks'
@@ -46,7 +46,8 @@ class Credentials:
 
 
 def routes():
-    return dict(GET=['/healthz', '/routes'], POST=[STATION_LOOKUP, STATION_PUBLISH, STATION_REVERT])
+    return dict(GET=['/healthz', '/routes'],
+                POST=[STATION_LOOKUP, DIVERSION_LOOKUP, STATION_PUBLISH, STATION_REVERT])
 
 
 def station_payload(request):
@@ -76,7 +77,10 @@ def station_payload(request):
 def make_server(portal, host='127.0.0.1', port=0, credentials=None):
     authority = credentials or Credentials.from_environment()
     capacity = BoundedSemaphore(32)
-    mutations = {STATION_PUBLISH: portal.station_registry.publish, STATION_REVERT: portal.station_registry.rollback}
+    mutations = {
+        STATION_PUBLISH: portal.station_registry.publish,
+        STATION_REVERT: portal.station_registry.rollback,
+    }
 
     class Request(BaseHTTPRequestHandler):
         def _finish(self, station_number, document):
@@ -99,9 +103,14 @@ def make_server(portal, host='127.0.0.1', port=0, credentials=None):
                 owner = authority.authenticate(self.headers)
                 if self.command == 'POST':
                     if path in mutations and not owner.administrator:
-                        raise Rejected('operator-required', 'Publication changes require operator access', 403)
+                        raise Rejected('operator-required', 'This change requires operator access', 403)
                     values = station_payload(self)
-                    station_result = portal.search(values, owner) if path == STATION_LOOKUP else mutations[path](values)
+                    if path == STATION_LOOKUP:
+                        station_result = portal.search(values, owner)
+                    elif path == DIVERSION_LOOKUP:
+                        station_result = portal.divert(values, owner)
+                    else:
+                        station_result = mutations[path](values)
                 else:
                     station_result = portal.health() if path == '/healthz' else dict(routes=routes())
                 self._finish(200, station_result)

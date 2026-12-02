@@ -12,10 +12,14 @@
 PYTHONPATH=src python3 -m textile_drop demo
 PYTHONPATH=src python3 -m textile_drop seed
 PYTHONPATH=src python3 -m textile_drop request sample_data/request.json
+PYTHONPATH=src python3 -m textile_drop publish sample_data/diversion_amendment.json
+PYTHONPATH=src python3 -m textile_drop divert sample_data/diversion_batch.json
 PYTHONPATH=src python3 -m unittest
 ```
 
 `demo` 单次输出正常请求、增量变更、异常结果和回滚结果，使用临时目录。演示查询为 `textile drop district:station`。损坏或过期的现场样本采用显式兜底，展示保守到访预估。
+
+傍晚多户集中捐衣时，先发布 `sample_data/diversion_amendment.json` 登记各站点可收衣类和袋位（图书亭是唯一开放的厚被点），再用 `divert` 提交 `sample_data/diversion_batch.json`。分流单按稀缺优先给厚被留位，普通衣物户绕行更远站点，不收的衣类（如布艺软装）列入 `unscheduled`；同一 `batch_id` 重试返回相同回执，不重复占位。
 
 容器启动后可查看服务状态及当前发布版。
 

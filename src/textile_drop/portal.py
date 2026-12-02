@@ -9,16 +9,19 @@ from .collection_capacity.service import screen_textile_intakes, visible_textile
 from .visit_observations.service import context_for_textile_intakes 
 from .detour_order.service import order_station_matches
 from .donation_advice.service import write_donation_advice
+from .diversion_plan.service import DiversionDesk
 
 TITLE = '旧衣捐赠点时段推荐'
 PACKAGE = 'textile_drop'
 STATION_LOOKUP = '/api/textiles/dropoffs'
+DIVERSION_LOOKUP = '/api/textiles/diversions'
 STATION_EXPOSURE_ENABLED = False
 
 
 class TextileIntakeDesk:
     def __init__(self, path):
         self.station_registry = TextileIntakeRegister(path, index_textile_intake, retire_textile_intake_withdrawals=False, validate=check_station_publication)
+        self.diversion_desk = DiversionDesk(self.station_registry, index_textile_intake)
 
     def health(self):
         station_edition_id = self.station_registry.current_station()
@@ -44,6 +47,9 @@ class TextileIntakeDesk:
             return write_donation_advice(station_edition, station_query, pool, station_eligible_pool, contextual, selected)
 
         return self.station_registry.decide(donation_drop_need, station_request_body, evaluate_station)
+
+    def divert(self, batch_body, actor):
+        return self.diversion_desk.issue(batch_body, actor)
 
 
 def check_station_publication(station_rules):

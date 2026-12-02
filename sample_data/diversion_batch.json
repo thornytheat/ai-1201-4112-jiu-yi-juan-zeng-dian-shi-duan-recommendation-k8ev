@@ -1,0 +1,57 @@
+{
+  "batch_id": "evening-community-run-1",
+  "at": 1796100000,
+  "district": "station",
+  "pickup_mode": "staffed",
+  "orders": [
+    {
+      "order_id": "H1",
+      "household": "一栋 302 王阿姨",
+      "fraction": "thick-bedding",
+      "bags": 1,
+      "origin": [92, 22]
+    },
+    {
+      "order_id": "H2",
+      "household": "一栋 501 李先生",
+      "fraction": "everyday-clothing",
+      "bags": 1,
+      "origin": [95, 25]
+    },
+    {
+      "order_id": "H3",
+      "household": "二栋 102 张姐",
+      "fraction": "everyday-clothing",
+      "bags": 1,
+      "origin": [100, 30]
+    },
+    {
+      "order_id": "H4",
+      "household": "二栋 603 陈叔",
+      "fraction": "outerwear",
+      "bags": 1,
+      "origin": [110, 40]
+    },
+    {
+      "order_id": "H5",
+      "household": "三栋 201 赵姨",
+      "fraction": "everyday-clothing",
+      "bags": 2,
+      "origin": [120, 45]
+    },
+    {
+      "order_id": "H6",
+      "household": "三栋 704 周伯",
+      "fraction": "footwear",
+      "bags": 1,
+      "origin": [135, 55]
+    },
+    {
+      "order_id": "H7",
+      "household": "四栋 401 吴奶奶",
+      "fraction": "soft-furnishings",
+      "bags": 1,
+      "origin": [150, 60]
+    }
+  ]
+}

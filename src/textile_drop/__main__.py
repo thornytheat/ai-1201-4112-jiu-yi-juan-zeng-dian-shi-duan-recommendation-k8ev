@@ -39,7 +39,7 @@ def application(parser):
     endpoints = {'health': lambda args: TextileIntakeDesk(args.db).health(), 'routes': lambda args: routes()}
     for name, callback in endpoints.items():
         commands.add_parser(name).set_defaults(handle=callback)
-    for name in ('request', 'publish', 'rollback', 'exposure'):
+    for name in ('request', 'publish', 'rollback', 'exposure', 'divert'):
         if name == 'exposure' and not STATION_EXPOSURE_ENABLED:
             continue
         command = commands.add_parser(name)
@@ -59,6 +59,9 @@ def document(args):
     if args.command == 'request':
         local = TextileIntakeReader(args.subject, tuple(args.role) or ('public',))
         return app.search(instructions, local)
+    if args.command == 'divert':
+        local = TextileIntakeReader(args.subject, tuple(args.role) or ('operator',), administrator=True)
+        return app.divert(instructions, local)
     actions = {'publish': app.station_registry.publish, 'rollback': app.station_registry.rollback}
     if args.command == 'exposure':
         return app.station_registry.exposure(instructions)
